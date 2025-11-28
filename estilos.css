@@ -1,0 +1,74 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+body{
+    height: 100vh;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(./imagenes/006-library-biblioteca-angelica-a-roma_0002.jpg) no-repeat center center/cover;
+}
+
+.contenido-centrado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.contenedor{
+    width: 100vw;
+    min-height: 600px;
+    max-width: 500px;
+    background-color: white;
+    border: 5px solid black;
+    border-radius: 30px;
+    padding: 20px;
+}
+
+.contenedor-interno{
+    width: 80%;
+}
+
+#titulo{
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'courgette',cursive;
+}
+
+#cita{
+    width: 100%;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 10px;
+}
+
+#autor{
+    width: 100%;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    font-family: 'courgette',cursive;
+
+}
+
+#boton-cambiar-cita{
+    width: 180px;
+    height: 50px;
+    font-size: 20px;
+}
